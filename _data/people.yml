@@ -46,17 +46,17 @@ PhD:
    # topic: 'High-fidelity'
   }
 
-#Postdoc:
-#- {name: '',
-#   position: '',
-#   image: '',
-#   email: '',
-#   office: '',
-#   phd: '',
-#   master: '',
-#   bachelor: '',
-#   topic: ''
-#   }
+Postdoc:
+- {name: 'Minmiao Wang',
+  position: 'PostDoc',
+  image: '',
+  email: '',
+  office: '',
+  phd: 'King Abdullah University of Science and Technology (2024)',
+  master: '',
+  bachelor: '',
+  topic: 'Discrete exterior calculus'
+  }
 
 #Master:
 
