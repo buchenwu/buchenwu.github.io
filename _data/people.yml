@@ -48,11 +48,11 @@ PhD:
 
 Postdoc:
 - {name: 'Minmiao Wang',
-  position: 'PostDoc',
+  position: 'PostDoc (12/2026 - )',
   image: 'assets/img/minmiaowang.png',
   email: '',
   office: '',
-  phd: 'King Abdullah University of Science and Technology (KAUST) (2024)',
+  phd: 'King Abdullah University of Science and Technology (KAUST)',
   master: '',
   bachelor: '',
   topic: 'Discrete exterior calculus'
