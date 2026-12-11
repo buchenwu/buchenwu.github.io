@@ -55,7 +55,7 @@ Postdoc:
   phd: 'King Abdullah University of Science and Technology (KAUST)',
   master: '',
   bachelor: '',
-  topic: 'Discrete exterior calculus'
+  # topic: 'Discrete exterior calculus'
   }
 
 #Master:
